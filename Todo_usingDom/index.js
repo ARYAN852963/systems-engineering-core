@@ -10,7 +10,7 @@ function whenclicked() {
     const deleteBtn = document.createElement("button");
     deleteBtn.innerText = "Delete";
     deleteBtn.onclick = function () {
-        newdiv.remove();
+        newdiv.remove(ig);
     };
 
     newdiv.appendChild(deleteBtn);
