@@ -1,14 +1,14 @@
-const fs = require("fs");
+import { readtodo, writetodo } from './src/storage.js';
 
-fs.readFile("a.txt", 'utf8', function(err, data){
-    console.log(data)
-})
+const todos = [
+    { 
+        id: 1, 
+        task: 'Study JavaScript', 
+        completed: false }
+];
 
+await writetodo(todos);
 
-const express = require('express')
-const app = express ()
+const savedtodos = await readtodo();
 
-app.get('/', function (req, res) {
-    res.send("Hello World")
-})
-app.listen(5500) //The port
+console.log(savedtodos);
