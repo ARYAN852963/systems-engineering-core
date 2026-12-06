@@ -1,11 +1,6 @@
 import { readtodo, writetodo } from './src/storage.js';
 
-const todos = [
-    { 
-        id: 1, 
-        task: 'Study JavaScript', 
-        completed: false }
-];
+const todos = [];
 
 await writetodo(todos);
 
