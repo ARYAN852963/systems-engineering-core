@@ -1,8 +1,8 @@
-const task1 = () =>{
+const task1 = () => {
     return new Promise((resolve) => {
         setTimeout(() => {
             console.log("Task 1");
-          resolve();
+            resolve();
         }, 1000);
     });
 };
@@ -11,32 +11,31 @@ const task2 = () => {
         setTimeout(() => {
             console.log("Task 2");
         }, 1000);
-         resolve();
+        resolve();
     });
 }
 const task3 = () => {
-    return new Promise((resolve) =>  {
+    return new Promise((resolve) => {
         setTimeout(() => {
-            console.log("Task 3") 
+            console.log("Task 3")
         }, 1000);
-         resolve();
+        resolve();
     });
 }
 const task4 = () => {
-    return new Promise((resolve) =>  {
+    return new Promise((resolve) => {
         setTimeout(() => {
-            console.log("Task 4") 
+            console.log("Task 4")
         }, 1000);
-         resolve();
+        resolve();
     });
 }
-task1()
-.then(() => task2())
-.then(() => task3())
-.then(() => task4())
-
+await task1()
+    .then(() => task2())
+    .then(() => task3())
+    .then(() => task4())
 // 2.
-const work1 = () =>{
+const work1 = () => {
     return new Promise((resolve) => {
         setTimeout(() => {
             console.log("Task 1");
@@ -53,17 +52,17 @@ const work2 = () => {
     });
 }
 const work3 = () => {
-    return new Promise((resolve) =>  {
+    return new Promise((resolve) => {
         setTimeout(() => {
-            console.log("Task 3") 
+            console.log("Task 3")
         }, 1000);
         resolve();
     });
 }
 const work4 = () => {
-    return new Promise((resolve) =>  {
+    return new Promise((resolve) => {
         setTimeout(() => {
-            console.log("Task 4") 
+            console.log("Task 4")
         }, 1000);
         resolve();
     });
@@ -88,7 +87,7 @@ async function calculate() {
     return 200;
 }
 
-async function call(){
+async function call() {
     const values = await calculate();
     console.log(values);
 }
